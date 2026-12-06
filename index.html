@@ -218,7 +218,17 @@
       .menu-container.tab-coffee .bean-info + .category-title,
       .menu-container.tab-coffee .category-title.column-break,
       .menu-container.tab-coffee .empty-title {
-        padding-top: 32px !important;
+        padding-top: 16px !important;
+      }
+
+      /* COFFEE 탭: 탭 ↔ 설명 카드, 카드 ↔ 첫 카테고리 간격 축소 */
+      .menu-container.tab-coffee {
+        padding-top: 12px !important;
+      }
+      .menu-container.tab-coffee .bean-info {
+        margin: 0 !important;
+        padding-top: 12px;
+        padding-bottom: 12px;
       }
     }
 
@@ -695,7 +705,8 @@
           {
             title: 'SPECIAL',
             items: [
-              { name: 'Dakar', nameKr: '다카르', price: '6,500', brief: ['미숫가루 베이스 + 샷'], hotice: 'ICE', desc: '고소한 미숫가루 베이스에 에스프레소 샷을 더한 시그니처 음료입니다.', emoji: '🥤' },
+              { name: 'Burnout', nameKr: '번아웃', price: '6,500', brief: ['카페라떼 베이스 + 마시멜로 + 초코시럽'], hotice: 'ICE', desc: '에스프레소 샷에 마시멜로와 초코시럽을 더한 시그니처 음료입니다.', emoji: '🥤' },
+              { name: 'Dakar', nameKr: '다카르', price: '6,500', brief: ['미숫가루 라떼 + 샷'], hotice: 'ICE', desc: '고소한 미숫가루 베이스에 에스프레소 샷을 더한 시그니처 음료입니다.', emoji: '🥤' },
               { name: 'Max Verstappen', nameKr: '막스 베르스타펜', price: '6,000', brief: ['레드불 + 샷 <span class="caution">고카페인</span>'], hotice: 'ICE', desc: '에너지 드링크 레드불에 에스프레소 샷을 더한 강력한 시그니처 음료입니다.', emoji: '🧃' },
               { name: 'NASCAR', nameKr: '나스카', price: '5,500', brief: ['코카콜라 + 샷'], hotice: 'ICE', desc: '시원한 코카콜라에 에스프레소 샷을 더한 특별한 시그니처 음료입니다.', emoji: '🥤' },
             ]
@@ -708,6 +719,7 @@
             title: 'ADE',
             items: [
               { name: `매실에이드 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#5a7a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="28" r="12" fill="#c8dc9a"/><path d="M24 16 Q22 10 18 8" stroke="#5a7a3a"/><path d="M22 12 Q26 8 30 10 Q29 14 24 15Z" fill="#8ab070" stroke="#3a5a2a"/><path d="M20 24 Q24 22 24 32"/></g></svg>`, price: '6,000', hotice: 'ICE', brief: ['제철 매실로 담근 수제 매실액 사용'], desc: '수제 매실 원액에 탄산을 더한 상큼달콤한 에이드입니다.', emoji: '🍹' },
+              { name: `유자에이드 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#c98a1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="28" r="13" fill="#f9d77a"/><path d="M24 15 Q22 9 17 7 Q16 12 20 15 Q22 16 24 15Z" fill="#a8c878" stroke="#5a7a3a"/><path d="M18 26 Q21 24 22 27"/><path d="M27 31 Q30 30 31 33"/><path d="M20 34 Q22 36 25 35"/></g></svg>`, price: '6,000', hotice: 'ICE', brief: ['고흥유자로 직접 만든 유자청'], desc: '고흥유자로 직접 만든 유자청에 탄산을 더한 상큼한 에이드입니다.', emoji: '🍊' },
               { name: `레몬에이드 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#b59a1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="26" rx="11" ry="14" fill="#f5e58a"/><path d="M24 12 L24 10"/><path d="M24 40 L24 42"/><path d="M18 26 Q24 24 30 26"/><path d="M20 22 Q24 20 28 22"/><path d="M20 30 Q24 32 28 30"/></g></svg>`, price: '6,500', hotice: 'ICE', brief: ['비정제 설탕을 넣은 수제 레몬에이드'], desc: '수제 레몬 원액에 탄산을 더한 상큼한 에이드입니다.', emoji: '🍋' },
               { name: `청귤에이드 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#3a7a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="28" r="13" fill="#b8dca8"/><path d="M22 15 Q20 8 14 6 Q12 10 16 14 Q20 16 22 15Z" fill="#c5e5c5" stroke="#3a7a3a"/><path d="M22 15 Q18 10 14 8"/><path d="M18 24 Q22 28 26 24"/><path d="M22 34 Q26 32 30 34"/></g></svg>`, price: '6,500', soldOut: true, seasonal: true, hotice: 'ICE', brief: ['수제 유기농 제주청귤 에이드'], desc: '유기농 청귤 원액에 탄산을 더한 상큼한 수제 에이드입니다.', emoji: '🍈' },
             ]
@@ -724,6 +736,7 @@
             columnBreak: true,
             items: [
               { name: `매실청귤칩차 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#5a7a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="28" r="12" fill="#c8dc9a"/><path d="M24 16 Q22 10 18 8" stroke="#5a7a3a"/><path d="M22 12 Q26 8 30 10 Q29 14 24 15Z" fill="#8ab070" stroke="#3a5a2a"/><path d="M20 24 Q24 22 24 32"/></g></svg>`, price: '5,500', hotice: 'HOT', brief: ['달콤한 매실차 + 새콤한 청귤칩'], desc: '달콤한 매실차에 새콤한 청귤칩을 더한 수제 차입니다.', emoji: '🍵' },
+              { name: `유자차 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#c98a1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="28" r="13" fill="#f9d77a"/><path d="M24 15 Q22 9 17 7 Q16 12 20 15 Q22 16 24 15Z" fill="#a8c878" stroke="#5a7a3a"/><path d="M18 26 Q21 24 22 27"/><path d="M27 31 Q30 30 31 33"/><path d="M20 34 Q22 36 25 35"/></g></svg>`, price: '5,500', hotice: 'HOT', desc: '고흥유자로 직접 만든 유자청으로 만든 유자차입니다.', emoji: '🍊' },
               { name: `레몬차 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#b59a1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="26" rx="11" ry="14" fill="#f5e58a"/><path d="M24 12 L24 10"/><path d="M24 40 L24 42"/><path d="M18 26 Q24 24 30 26"/><path d="M20 22 Q24 20 28 22"/><path d="M20 30 Q24 32 28 30"/></g></svg>`, price: '6,000', hotice: 'HOT', desc: '수제 레몬청으로 만든 상큼한 레몬차입니다.', emoji: '🍋' },
               { name: `생강차 <span class="handmade-mark">수제</span>`, price: '7,000', seasonal: true, hotice: 'HOT', desc: '국산 생강으로 만든 수제 생강차입니다.', emoji: '🍵' },
               { name: '밀크티', price: '5,000', soldOut: true, hotice: true, desc: '진한 홍차에 우유와 시럽을 더한 달콤한 밀크티입니다.', emoji: '🥤' },
