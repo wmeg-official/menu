@@ -485,6 +485,40 @@
       white-space: nowrap;
     }
 
+    .menu-price-stack {
+      display: flex;
+      flex-direction: column-reverse;
+      align-items: flex-end;
+      gap: 2px;
+    }
+
+    .menu-price-stack .menu-price {
+      margin-right: 22px;
+    }
+
+    .menu-price-stack .menu-price {
+      color: #d33;
+    }
+
+    .menu-price-old {
+      position: relative;
+      display: inline-block;
+      font-size: 20px;
+      font-weight: 700;
+      color: #555;
+      white-space: nowrap;
+    }
+
+    .menu-price-old::after {
+      content: '';
+      position: absolute;
+      left: -3px;
+      right: -3px;
+      top: 50%;
+      border-top: 2px solid #d33;
+      transform: rotate(-10deg);
+    }
+
     /* 모달 오버레이 */
     .modal-overlay {
       display: none;
@@ -657,7 +691,7 @@
             items: [
               { name: '하이네켄 0.0', abv: '0.0%', price: '6,000', brief: ['F1 글로벌 파트너'], desc: '네덜란드 프리미엄 논알콜 라거. 깔끔한 맛과 은은한 홉의 풍미가 특징입니다.', emoji: '🍻' },
               { name: '페로니', abv: '5.1%', soldOut: true, price: '6,500', brief: ['스쿠데리아 페라리 F1팀 공식 파트너'], desc: '이탈리아 대표 프리미엄 라거. 깔끔하고 상쾌한 맛이 특징입니다.', emoji: '🍻' },
-              { name: '코로나', abv: '4.6%', price: '6,500', brief: ['분노의 질주'], desc: '멕시코 대표 라거. 가볍고 청량한 맛으로 전 세계에서 사랑받는 맥주입니다.', emoji: '🍻' },
+              { name: '코로나', abv: '4.6%', oldPrice: '6,500', price: '5,500', brief: ['분노의 질주'], desc: '멕시코 대표 라거. 가볍고 청량한 맛으로 전 세계에서 사랑받는 맥주입니다.', emoji: '🍻' },
             ]
           },
           {
@@ -665,7 +699,7 @@
             columnBreak: true,
             items: [
               { name: '사무엘 아담스', abv: '5.0%', price: '6,500', brief: ['미국 보스턴 라거'], desc: '미국 보스턴을 대표하는 프리미엄 라거. 풍부한 몰트와 균형 잡힌 홉의 풍미가 특징입니다.', emoji: '🍻' },
-              { name: '비라모레띠', abv: '4.6%', price: '6,500', brief: ['WEC 이몰라 기념 한정 판매'], desc: '이탈리아 전통 라거. WEC 이몰라 기념 한정 판매입니다.', emoji: '🍻' },
+              { name: '비라모레띠', abv: '4.6%', oldPrice: '6,500', price: '5,500', brief: ['WEC 이몰라 기념 한정 판매'], desc: '이탈리아 전통 라거. WEC 이몰라 기념 한정 판매입니다.', emoji: '🍻' },
               { name: '런던 프라이드', abv: '4.7%', price: '7,000', brief: ['런던 대표 에일. 영국 GP 기념'], desc: '영국 런던의 전통 페일 에일. 풍부한 몰트 향과 균형 잡힌 홉의 쌉쌀함이 특징입니다.', emoji: '🍻' },
             ]
           },
@@ -847,7 +881,7 @@
             ${briefHtml}
           </div>
           <div class="menu-right">
-            <span class="menu-price">${item.price}원</span>
+            ${item.oldPrice ? `<div class="menu-price-stack"><span class="menu-price-old">${item.oldPrice}원</span><span class="menu-price">${item.price}원</span></div>` : `<span class="menu-price">${item.price}원</span>`}
           </div>
         </div>`;
         });
