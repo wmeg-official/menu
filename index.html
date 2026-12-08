@@ -689,8 +689,9 @@
           {
             title: 'BOTTLE',
             items: [
-              { name: '하이네켄 0.0', abv: '0.0%', price: '6,000', brief: ['F1 글로벌 파트너'], desc: '네덜란드 프리미엄 논알콜 라거. 깔끔한 맛과 은은한 홉의 풍미가 특징입니다.', emoji: '🍻' },
               { name: '비라모레띠', abv: '4.6%', oldPrice: '6,500', price: '5,500', brief: ['WEC 이몰라 기념 한정 판매'], desc: '이탈리아 전통 라거. WEC 이몰라 기념 한정 판매입니다.', emoji: '🍻' },
+              { name: '하이네켄 0.0', abv: '0.0%', price: '6,000', brief: ['F1 글로벌 파트너'], desc: '네덜란드 프리미엄 논알콜 라거. 깔끔한 맛과 은은한 홉의 풍미가 특징입니다.', emoji: '🍻' },
+              { name: '하이네켄', abv: '5.0%', price: '6,000', desc: '네덜란드 프리미엄 라거. 깔끔한 맛과 은은한 홉의 풍미가 특징입니다.', emoji: '🍻' },
               { name: '사무엘 아담스', abv: '5.0%', price: '6,500', brief: ['미국 보스턴 라거'], desc: '미국 보스턴을 대표하는 프리미엄 라거. 풍부한 몰트와 균형 잡힌 홉의 풍미가 특징입니다.', emoji: '🍻' },
               { name: '런던 프라이드', abv: '4.7%', price: '7,000', brief: ['런던 대표 에일. 영국 GP 기념'], desc: '영국 런던의 전통 페일 에일. 풍부한 몰트 향과 균형 잡힌 홉의 쌉쌀함이 특징입니다.', emoji: '🍻' },
             ]
@@ -699,7 +700,8 @@
             title: 'COCKTAIL',
             columnBreak: true,
             items: [
-              { name: '알국왕', nameKr: '칼리모초', price: '7,000', brief: ['레드와인 + 코카콜라 + 레몬'], desc: '레드와인과 코카콜라, 레몬을 더한 스페인 대표 칵테일 칼리모초입니다.', emoji: '🍷' },
+              { name: 'El Nano', nameKr: '칼리모초', price: '7,000', brief: ['레드와인 + 코카콜라 + 레몬'], desc: '레드와인과 코카콜라, 레몬을 더한 스페인 대표 칵테일 칼리모초입니다.', emoji: '🍷' },
+              { name: 'Smooth Operator', nameKr: '띤또 데 베라노', price: '7,000', soldOut: true, brief: ['레드와인 + 스프라이트 + 레몬'], desc: '레드와인에 스프라이트와 레몬을 더한 스페인식 여름 와인 칵테일 띤또 데 베라노입니다.', emoji: '🍷' },
             ]
           },
         ]
@@ -766,7 +768,7 @@
               { name: `유자차 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#c98a1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="28" r="13" fill="#f9d77a"/><path d="M24 15 Q22 9 17 7 Q16 12 20 15 Q22 16 24 15Z" fill="#a8c878" stroke="#5a7a3a"/><path d="M18 26 Q21 24 22 27"/><path d="M27 31 Q30 30 31 33"/><path d="M20 34 Q22 36 25 35"/></g></svg>`, price: '5,500', hotice: 'HOT', desc: '고흥유자로 직접 만든 유자청으로 만든 유자차입니다.', emoji: '🍊' },
               { name: `레몬차 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#b59a1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="26" rx="11" ry="14" fill="#f5e58a"/><path d="M24 12 L24 10"/><path d="M24 40 L24 42"/><path d="M18 26 Q24 24 30 26"/><path d="M20 22 Q24 20 28 22"/><path d="M20 30 Q24 32 28 30"/></g></svg>`, price: '6,000', hotice: 'HOT', desc: '수제 레몬청으로 만든 상큼한 레몬차입니다.', emoji: '🍋' },
               { name: `생강차 <span class="handmade-mark">수제</span>`, price: '7,000', seasonal: true, hotice: 'HOT', desc: '국산 생강으로 만든 수제 생강차입니다.', emoji: '🍵' },
-              { name: '밀크티', price: '5,000', soldOut: true, hotice: true, desc: '진한 홍차에 우유와 시럽을 더한 달콤한 밀크티입니다.', emoji: '🥤' },
+              { name: '로얄밀크티', price: '6,000', hotice: true, desc: '진한 홍차에 우유와 시럽을 더한 달콤한 로얄밀크티입니다.', emoji: '🥤' },
               { name: '우롱차', price: '5,000', hotice: true, desc: '은은한 꽃향과 부드러운 맛이 특징인 반발효차입니다.', emoji: '🍵' },
               { name: '캐모마일', price: '5,000', brief: ['일반 / 허니'], hotice: true, desc: '은은한 꽃향으로 마음이 편안해지는 허브티입니다. 일반 / 허니 선택 가능합니다.', emoji: '🌼' },
               { name: 'Yellow Cream', nameKr: '과일블렌드', price: '5,000', brief: ['사과조각 71%, 건조사과다이스 8%, 스피어민트잎 5% 등'], hotice: true, desc: '상큼한 사과와 스피어민트, 금잔화꽃이 어우러진 과일 블렌드 티입니다.', emoji: '🍎' },
@@ -837,7 +839,7 @@
               </div>
               <div>음료 리필 <span class="bean-info-price">1,000원</span> <span class="bean-info-sub">(리필은 아메리카노로 제공됩니다.)</span></div>
               <div class="bean-info-takeout">Take Out <span class="bean-info-price">1,500원 할인</span></div>
-              <div>스탬프 8번 적립 시 <span class="bean-info-price">제조음료 1잔 무료</span></div>
+              <div>스탬프 8번 적립 시 <span class="bean-info-price">아메리카노 1잔 무료</span> (타음료 변경 가능)</div>
             </div>
           </div>`;
       }
