@@ -403,6 +403,21 @@
       font-size: 22px;
       font-weight: 700;
       color: #222;
+      position: relative;
+    }
+
+    .new-tag {
+      position: absolute;
+      left: -14px;
+      top: -14px;
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1;
+      color: #d33;
+      letter-spacing: 0.5px;
+      transform: rotate(-45deg);
+      transform-origin: left bottom;
+      pointer-events: none;
     }
 
     .hotice {
@@ -690,10 +705,10 @@
             title: 'BOTTLE',
             items: [
               { name: '비라모레띠', abv: '4.6%', oldPrice: '6.5', price: '5.5', brief: ['WEC 이몰라 기념 한정 판매'], desc: '이탈리아 전통 라거. WEC 이몰라 기념 한정 판매입니다.', emoji: '🍻' },
+              { name: '런던 프라이드', abv: '4.7%', oldPrice: '7.0', price: '6.0', brief: ['런던 대표 에일. 영국 GP 기념'], desc: '영국 런던의 전통 페일 에일. 풍부한 몰트 향과 균형 잡힌 홉의 쌉쌀함이 특징입니다.', emoji: '🍻' },
               { name: '하이네켄 0.0', abv: '0.0%', price: '6.0', brief: ['F1 글로벌 파트너'], desc: '네덜란드 프리미엄 논알콜 라거. 깔끔한 맛과 은은한 홉의 풍미가 특징입니다.', emoji: '🍻' },
               { name: '하이네켄', abv: '5.0%', price: '6.0', desc: '네덜란드 프리미엄 라거. 깔끔한 맛과 은은한 홉의 풍미가 특징입니다.', emoji: '🍻' },
-              { name: '사무엘 아담스', abv: '5.0%', price: '6.5', brief: ['미국 보스턴 라거'], desc: '미국 보스턴을 대표하는 프리미엄 라거. 풍부한 몰트와 균형 잡힌 홉의 풍미가 특징입니다.', emoji: '🍻' },
-              { name: '런던 프라이드', abv: '4.7%', price: '7.0', brief: ['런던 대표 에일. 영국 GP 기념'], desc: '영국 런던의 전통 페일 에일. 풍부한 몰트 향과 균형 잡힌 홉의 쌉쌀함이 특징입니다.', emoji: '🍻' },
+              { name: '사무엘 아담스', abv: '5.0%', price: '6.5', brief: ['미국 보스턴 라거'], desc: '미국 보스턴을 대표하는 프리미엄 라거. 풍부한 몰트와 균형 잡힌 홉의 풍미가 특징입니다.', emoji: '🍻' }
             ]
           },
           {
@@ -749,8 +764,7 @@
             items: [
               { name: `매실에이드 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#5a7a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="28" r="12" fill="#c8dc9a"/><path d="M24 16 Q22 10 18 8" stroke="#5a7a3a"/><path d="M22 12 Q26 8 30 10 Q29 14 24 15Z" fill="#8ab070" stroke="#3a5a2a"/><path d="M20 24 Q24 22 24 32"/></g></svg>`, price: '6.0', hotice: 'ICE', brief: ['제철 매실로 담근 수제 매실액 사용'], desc: '수제 매실 원액에 탄산을 더한 상큼달콤한 에이드입니다.', emoji: '🍹' },
               { name: `유자에이드 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#c98a1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="28" r="13" fill="#f9d77a"/><path d="M24 15 Q22 9 17 7 Q16 12 20 15 Q22 16 24 15Z" fill="#a8c878" stroke="#5a7a3a"/><path d="M18 26 Q21 24 22 27"/><path d="M27 31 Q30 30 31 33"/><path d="M20 34 Q22 36 25 35"/></g></svg>`, price: '6.0', hotice: 'ICE', brief: ['고흥유자로 직접 만든 유자청'], desc: '고흥유자로 직접 만든 유자청에 탄산을 더한 상큼한 에이드입니다.', emoji: '🍊' },
-              { name: `레몬에이드 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#b59a1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="26" rx="11" ry="14" fill="#f5e58a"/><path d="M24 12 L24 10"/><path d="M24 40 L24 42"/><path d="M18 26 Q24 24 30 26"/><path d="M20 22 Q24 20 28 22"/><path d="M20 30 Q24 32 28 30"/></g></svg>`, price: '6.5', hotice: 'ICE', brief: ['비정제 설탕을 넣은 수제 레몬에이드'], desc: '수제 레몬 원액에 탄산을 더한 상큼한 에이드입니다.', emoji: '🍋' },
-              { name: `청귤에이드 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#3a7a3a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="28" r="13" fill="#b8dca8"/><path d="M22 15 Q20 8 14 6 Q12 10 16 14 Q20 16 22 15Z" fill="#c5e5c5" stroke="#3a7a3a"/><path d="M22 15 Q18 10 14 8"/><path d="M18 24 Q22 28 26 24"/><path d="M22 34 Q26 32 30 34"/></g></svg>`, price: '6.5', soldOut: true, seasonal: true, hotice: 'ICE', brief: ['수제 유기농 제주청귤 에이드'], desc: '유기농 청귤 원액에 탄산을 더한 상큼한 수제 에이드입니다.', emoji: '🍈' },
+              { name: `레몬에이드 <span class="handmade-mark">수제</span> <svg class="sketch-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#b59a1a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="26" rx="11" ry="14" fill="#f5e58a"/><path d="M24 12 L24 10"/><path d="M24 40 L24 42"/><path d="M18 26 Q24 24 30 26"/><path d="M20 22 Q24 20 28 22"/><path d="M20 30 Q24 32 28 30"/></g></svg>`, price: '6.5', hotice: 'ICE', brief: ['비정제 설탕을 넣은 수제 레몬에이드'], desc: '수제 레몬 원액에 탄산을 더한 상큼한 에이드입니다.', emoji: '🍋' }
             ]
           },
           {
@@ -769,9 +783,9 @@
               { name: '캐모마일', price: '4.5', hotice: true, desc: '은은한 꽃향으로 마음이 편안해지는 허브티입니다.', emoji: '🌼' },
               { name: 'Yellow Cream', nameKr: '과일블렌드', price: '4.5', brief: ['사과조각 71%, 건조사과다이스 8%, 스피어민트잎 5% 등'], hotice: true, desc: '상큼한 사과와 스피어민트, 금잔화꽃이 어우러진 과일 블렌드 티입니다.', emoji: '🍎' },
               { name: '로얄밀크티', price: '5.0', hotice: true, desc: '진한 홍차에 우유와 시럽을 더한 달콤한 로얄밀크티입니다.', emoji: '🥤' },
-              { name: '민트 그린 유자차', price: '5.5', hotice: 'HOT', desc: '민트 그린티에 유자청을 더한 상큼한 차입니다.', emoji: '🍵' },
-              { name: '히비스커스 레몬 티', price: '5.5', hotice: 'HOT', desc: '새콤한 히비스커스에 레몬을 더한 티입니다.', emoji: '🌺' },
-              { name: '허니 캐모마일 유자차', price: '5.5', hotice: 'HOT', desc: '캐모마일에 꿀과 유자청을 더한 부드러운 차입니다.', emoji: '🌼' },
+              { name: '민트 그린 유자차', price: '5.5', hotice: 'HOT', isNew: true, desc: '민트 그린티에 유자청을 더한 상큼한 차입니다.', emoji: '🍵' },
+              { name: '허니 캐모마일 유자차', price: '5.5', hotice: 'HOT', isNew: true, desc: '캐모마일에 꿀과 유자청을 더한 부드러운 차입니다.', emoji: '🌼' },
+              { name: '히비스커스 레몬 티', price: '5.5', hotice: 'HOT', isNew: true, desc: '새콤한 히비스커스에 레몬을 더한 티입니다.', emoji: '🌺' },
               { name: `생강차 <span class="handmade-mark">수제</span>`, price: '7.0', seasonal: true, hotice: 'HOT', desc: '국산 생강으로 만든 수제 생강차입니다.', emoji: '🍵' }
             ]
           }
@@ -871,7 +885,7 @@
           html += `
         <div class="menu-item" data-tab="${tab}" data-cat="${cat.title}" data-idx="${idx}">
           <div class="menu-left">
-            <div class="menu-name">${item.name}${item.nameKr ? ` <span class="menu-name-kr">${item.nameKr}</span>` : ''} ${abvHtml} ${hoticeHtml} ${soldOutHtml}</div>
+            <div class="menu-name">${item.isNew ? '<span class="new-tag">New</span>' : ''}${item.name}${item.nameKr ? ` <span class="menu-name-kr">${item.nameKr}</span>` : ''} ${abvHtml} ${hoticeHtml} ${soldOutHtml}</div>
             ${briefHtml}
           </div>
           <div class="menu-right">
